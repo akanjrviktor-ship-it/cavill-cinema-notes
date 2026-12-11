@@ -1,0 +1,45 @@
+
+<svg xmlns="http://www.w3.org/2000/svg"
+     width="1200" height="630"
+     viewBox="0 0 1200 630">
+
+  <rect width="1200" height="630" fill="#101216"/>
+
+  <rect x="55" y="55"
+        width="1090" height="520"
+        fill="none"
+        stroke="#c5a878"
+        stroke-width="2"/>
+
+  <text x="100" y="190"
+        fill="#c5a878"
+        font-family="Arial"
+        font-size="22"
+        letter-spacing="8">
+    AN INDEPENDENT FAN JOURNAL
+  </text>
+
+  <text x="100" y="330"
+        fill="#e9e5dc"
+        font-family="Georgia"
+        font-size="92">
+    CAVILL
+  </text>
+
+  <text x="100" y="430"
+        fill="#c5a878"
+        font-family="Georgia"
+        font-style="italic"
+        font-size="92">
+    CINEMA NOTES
+  </text>
+
+  <text x="103" y="505"
+        fill="#a7a39a"
+        font-family="Arial"
+        font-size="18"
+        letter-spacing="4">
+    THE CRAFT. THE ROLES. THE MOMENTS.
+  </text>
+
+</svg>
