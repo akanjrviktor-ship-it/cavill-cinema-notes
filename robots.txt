@@ -1,5 +1,4 @@
-
 User-agent: *
 Allow: /
 
-Sitemap: https://cavillcinemanotes.info/sitemap.xml
+Sitemap: https://akanjrviktor-ship-it.github.io/cavill-cinema-notes/sitemap.xml
